@@ -1,9 +1,10 @@
-# Lara
+# Lara (`lara-aatma-sahayak`)
 
-A voice companion that sits in your Windows tray. Hold a key, talk, and it
-answers out loud — in about two seconds.
+## About
 
-It can also see your screen and drive your browser, but only when you ask.
+**Lara** is a privacy-first, low-latency Windows voice companion that lives in your system tray. Hold a key, speak naturally, and get spoken responses in ~2 seconds—powered by local speech recognition (**faster-whisper**), local neural text-to-speech (**Piper**), and your choice of cloud LLM (**Groq**, **Cerebras**, or **Google Gemini**) with automatic multi-provider fallback.
+
+It can also see your screen and drive your existing browser, **only when you ask**.
 
 ```
 You     Alt+Space   "what am I looking at?"
@@ -64,7 +65,7 @@ Your API key is encrypted with your Windows account and stored on your machine.
 **Requires Windows 10 or 11.** Nothing else — no Python, no setup.
 
 1. Download `Lara-windows.zip` from the
-   [latest release](https://github.com/chaurasia-aryan/ChatBotGemini/releases/latest).
+   [latest release](https://github.com/chaurasia-aryan/lara-aatma-sahayak/releases/latest).
 2. Unzip it somewhere you will keep it — your Documents folder is fine.
 3. Run **`Lara.exe`**.
 
@@ -191,8 +192,8 @@ service that can see is available again.
 
 ### 1. Clone & Create Virtual Environment
 ```powershell
-git clone https://github.com/chaurasia-aryan/ChatBotGemini.git
-cd ChatBotGemini
+git clone https://github.com/chaurasia-aryan/lara-aatma-sahayak.git
+cd lara-aatma-sahayak
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
@@ -260,7 +261,7 @@ stopped talking.
 
 The orb's shader is adapted from a community WebGL orb that circulated as a
 React component; the original author is unknown to us. If you recognise it,
-please [open an issue](https://github.com/chaurasia-aryan/ChatBotGemini/issues) and we
+please [open an issue](https://github.com/chaurasia-aryan/lara-aatma-sahayak/issues) and we
 will credit you — see [`docs/orb`](docs/orb).
 
 ## Licence
