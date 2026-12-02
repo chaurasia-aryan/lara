@@ -1,0 +1,47 @@
+# --- Secrets ---------------------------------------------------------------
+.env
+*.key
+
+# --- Virtual environment ---------------------------------------------------
+.venv/
+venv/
+
+# --- Python ----------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Models, voices, and vendored binaries (fetched by scripts/setup) ------
+models/
+voices/
+vendor/
+*.onnx
+*.onnx.json
+*.bin
+
+# --- Build artifacts -------------------------------------------------------
+build/
+dist/
+Output/
+# Lara.spec is the build recipe and is committed. PyInstaller also writes
+# throwaway .spec files next to whatever it is told to build; those are not.
+*.spec
+!Lara.spec
+
+# --- Runtime scratch -------------------------------------------------------
+logs/
+*.log
+recordings/
+*.wav
+
+# --- Editors & OS ----------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# --- Generated at build time ----------------------------------------------
+assets/*.ico
