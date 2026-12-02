@@ -1,4 +1,4 @@
-# Lara (`lara-aatma-sahayak`)
+# Lara
 
 ## About
 
